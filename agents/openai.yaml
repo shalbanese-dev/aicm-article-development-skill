@@ -1,0 +1,4 @@
+interface:
+  display_name: "AICM Article Development"
+  short_description: "Develop AICM articles section by section"
+  default_prompt: "Use $aicm-article-development to help me develop an AICM article from an initial idea."
